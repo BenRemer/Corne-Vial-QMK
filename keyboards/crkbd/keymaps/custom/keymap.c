@@ -18,7 +18,7 @@ enum custom_keycodes {
     TD_RALT,
 };
 
-#define LAYER_TIMEOUT_MS 30000UL
+#define LAYER_TIMEOUT_MS 6000UL
 static uint32_t layer_timeout_timer = 0;
 
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
